@@ -1,0 +1,18 @@
+subscriptions:
+- wex: https://d.kstore.dev/download/9280/wex.json
+
+cache:
+  directory: /var/www/tvbox-spider
+  subscription_timeout: 3600
+
+tmdb:
+  api_key: xxx # 请填入 TMDB 的 API Key
+  language: zh-CN
+  timeout: 30
+
+emby:
+  server_name: TMDB
+  username: emby
+  password: "emby" # 留空允许匿名访问，公网部署前请设置密码
+  cache_directory: /var/www/tvbox-spider/emby
+  include_adult: true

@@ -38,7 +38,8 @@ class TvboxWsgiTest(unittest.TestCase):
         self.config_file.write_text(
             f"subscriptions:\n- wex: {UPSTREAM}\ncache:\n  directory: {self.resource_dir.parent}\n", encoding="utf-8",
         )
-        self.application.__globals__.update(CONFIG_FILE=self.config_file, urlopen=self.urlopen)
+        self.enterContext(patch("tvbox.CONFIG_FILE", self.config_file))
+        self.enterContext(patch("tvbox.urlopen", self.urlopen))
 
     def request(self, path, script_name=""):
         environ = {}

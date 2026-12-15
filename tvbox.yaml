@@ -1,6 +1,0 @@
-subscriptions:
-- wex: https://d.kstore.dev/download/9280/wex.json
-cache:
-  directory: /var/www/tvbox-spider
-  subscription_timeout: 3600
-
